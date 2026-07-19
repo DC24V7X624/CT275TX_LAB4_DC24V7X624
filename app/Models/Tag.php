@@ -97,7 +97,12 @@ class Tag
 
         return $result;
     }
-
+    public function belongsToUser($tagId, $userId)
+    {
+        $stmt = $this->db->prepare("SELECT 1 FROM tags WHERE id = :id AND user_id = :user_id");
+        $stmt->execute(['id' => $tagId, 'user_id' => $userId]);
+        return (bool) $stmt->fetch();
+    }
     public function update(string $name): bool
     {
         if ($this->id < 0) {

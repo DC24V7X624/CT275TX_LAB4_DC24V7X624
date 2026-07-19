@@ -34,4 +34,19 @@ class Controller
     {
         return session_get_once('form', []);
     }
+    public function sendNotFound()
+   {
+       http_response_code(404);
+      $this->sendPage('errors/404');
+   }
+   public function index()
+{
+   $flashData = session_get_once('flash_data', []);
+   $errors = $flashData['errors'] ?? [];
+   $old = $flashData['old'] ?? [];
+   $this->sendPage('index', [
+   'errors' => $errors,
+   'old' => $old
+]);
+}
 }
