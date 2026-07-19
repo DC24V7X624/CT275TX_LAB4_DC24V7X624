@@ -2,11 +2,11 @@
 
 Học kỳ 1, Năm học: 2025-2026
 
-**Họ tên**: ...
+**Họ tên**: Nguyễn Trí Nhân
 
-**MSSV**: ...
+**MSSV**: DC24V7X624
 
-**Lớp HP**: ...
+**Lớp HP**: CT275
 
 ## Triển khai trên nginx
 
